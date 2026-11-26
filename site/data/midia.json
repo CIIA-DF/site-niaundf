@@ -1,0 +1,337 @@
+{
+ "_leia": "Biblioteca de mídia. Cada item aponta para um arquivo em midia/ (vindo do zip do NotebookLM) ou para um vídeo do YouTube (youtube = ID do vídeo). Item sem arquivo e sem youtube não aparece. Item só aparece com \"revisado\": true, marcado depois que alguém da coordenação assistiu ou leu e conferiu contra as páginas de projeto do vault (o NotebookLM erra nomes, siglas e números).",
+ "_revisado_por": "Visualização local ativada",
+ "videos": [
+  {
+   "titulo": "NIAUnDF em um minuto",
+   "arquivo": "midia/videos/R01_Reel_60s_NIAUnDF_em_um_minuto.mp4",
+   "revisado": true,
+   "vertical": true
+  },
+  {
+   "titulo": "IA contra a dengue",
+   "arquivo": "midia/videos/R02_Reel_60s_IA_contra_a_dengue.mp4",
+   "frente": "saude",
+   "revisado": true,
+   "vertical": true
+  },
+  {
+   "titulo": "DataCamp sem custo para aluno da UnDF",
+   "arquivo": "midia/videos/R03_Reel_60s_DataCamp_sem_custo_para_aluno_da_UnDF.mp4",
+   "projeto": "ia-para-universitarios",
+   "frente": "formacao",
+   "revisado": true,
+   "vertical": true
+  },
+  {
+   "titulo": "Hermes: IA que lê o SEI",
+   "arquivo": "midia/videos/R04_Reel_60s_Hermes_IA_que_le_o_SEI.mp4",
+   "projeto": "hermes",
+   "frente": "gestao",
+   "revisado": true,
+   "vertical": true
+  },
+  {
+   "titulo": "A criação oficial do NIAUnDF",
+   "arquivo": "midia/videos/R05_Reel_60s_A_criacao_oficial_do_NIAUnDF.mp4",
+   "revisado": true,
+   "vertical": true
+  },
+  {
+   "titulo": "NIASci: IA para entender a ciência",
+   "arquivo": "midia/videos/R06_Reel_60s_NIASci_IA_para_entender_a_ciencia.mp4",
+   "frente": "ciencia",
+   "revisado": true,
+   "vertical": true
+  },
+  {
+   "titulo": "CIIA e NIAUnDF",
+   "arquivo": "midia/videos/R07_Reel_60s_CIIA_e_NIAUnDF.mp4",
+   "revisado": true,
+   "vertical": true
+  },
+  {
+   "titulo": "O que é e o que faz o NIAUnDF (YouTube)",
+   "arquivo": "midia/videos/V01_Video_explicativo_O_que_e_e_o_que_faz_o_NIAUnDF_YouTube.mp4",
+   "revisado": true
+  },
+  {
+   "titulo": "Lupa Digital",
+   "arquivo": "midia/videos/V26_Video_curto_do_projeto_Lupa_Digital.mp4",
+   "projeto": "lupa-digital",
+   "frente": "ciencia",
+   "revisado": true
+  },
+  {
+   "titulo": "INPI: Patentes",
+   "arquivo": "midia/videos/V27_Video_curto_do_projeto_INPI_Patentes.mp4",
+   "projeto": "patentes",
+   "frente": "ciencia",
+   "revisado": true
+  },
+  {
+   "titulo": "Observatório de IA",
+   "arquivo": "midia/videos/V28_Video_curto_do_projeto_Observatorio_de_IA.mp4",
+   "projeto": "observatorio",
+   "frente": "ciencia",
+   "revisado": true
+  },
+  {
+   "titulo": "Acompanhamento de Projetos",
+   "arquivo": "midia/videos/V29_Video_curto_do_projeto_Acompanhamento_de_Projetos.mp4",
+   "projeto": "acompanhamento-projetos",
+   "frente": "gestao",
+   "revisado": true
+  },
+  {
+   "titulo": "MMI: Modelo de Maturidade Institucional em IA",
+   "arquivo": "midia/videos/V30_Video_curto_do_projeto_MMI_Modelo_de_Maturidade_Institucional_em_IA.mp4",
+   "projeto": "mmi",
+   "frente": "gestao",
+   "revisado": true
+  },
+  {
+   "titulo": "SEDES: apoio aos CRAS e CREAS",
+   "arquivo": "midia/videos/V31_Video_curto_do_projeto_SEDES_apoio_aos_CRAS_e_CREAS.mp4",
+   "projeto": "sedes",
+   "frente": "gestao",
+   "revisado": true
+  }
+ ],
+ "audios": [
+  {
+   "titulo": "o NIAUnDF, o CIIA e a UnDF",
+   "arquivo": "midia/audios/A01_Podcast_aprofundado_o_NIAUnDF_o_CIIA_e_a_UnDF.m4a",
+   "revisado": true
+  },
+  {
+   "titulo": "a criação oficial do núcleo na UnDF",
+   "arquivo": "midia/audios/A02_Podcast_curto_a_criacao_oficial_do_nucleo_na_UnDF.m4a",
+   "revisado": true
+  },
+  {
+   "titulo": "IA no ensino superior (Livro de proposições institucionais sobre IA)",
+   "arquivo": "midia/audios/A03b_Debate_IA_no_ensino_superior_Livro_de_proposicoes_institucionais_sobre.m4a",
+   "revisado": true
+  },
+  {
+   "titulo": "Formação de pessoas",
+   "arquivo": "midia/audios/A11_Podcast_curto_da_frente_Formacao_de_pessoas.m4a",
+   "frente": "formacao",
+   "revisado": true
+  },
+  {
+   "titulo": "IA na gestão pública",
+   "arquivo": "midia/audios/A12_Podcast_curto_da_frente_IA_na_gestao_publica.m4a",
+   "frente": "gestao",
+   "revisado": true
+  },
+  {
+   "titulo": "IA contra a dengue e pelo cuidado no SUS",
+   "arquivo": "midia/audios/A13_Podcast_curto_da_frente_IA_contra_a_dengue_e_pelo_cuidado_no_SUS.m4a",
+   "frente": "saude",
+   "revisado": true
+  },
+  {
+   "titulo": "NIASci: a universidade olhando para a própria ciência",
+   "arquivo": "midia/audios/A14_Podcast_curto_da_frente_NIASci_a_universidade_olhando_para_a_propria_c.m4a",
+   "frente": "ciencia",
+   "revisado": true
+  }
+ ],
+ "infograficos": [
+  {
+   "titulo": "Formação de pessoas",
+   "arquivo": "midia/infograficos/F1_Infografico_da_frente_Formacao_de_pessoas.png",
+   "frente": "formacao",
+   "revisado": true
+  },
+  {
+   "titulo": "IA contra a dengue e pelo cuidado no SUS",
+   "arquivo": "midia/infograficos/F3_Infografico_da_frente_IA_contra_a_dengue_e_pelo_cuidado_no_SUS.png",
+   "frente": "saude",
+   "revisado": true
+  },
+  {
+   "titulo": "NIASci: a universidade olhando para a própria ciência",
+   "arquivo": "midia/infograficos/F4_Infografico_da_frente_NIASci_a_universidade_olhando_para_a_propria_cie.png",
+   "frente": "ciencia",
+   "revisado": true
+  },
+  {
+   "titulo": "Livro de proposições institucionais sobre IA",
+   "arquivo": "midia/infograficos/I04b_Infografico_Livro_de_proposicoes_institucionais_sobre_IA.png",
+   "revisado": true
+  },
+  {
+   "titulo": "e-Lattes",
+   "arquivo": "midia/infograficos/P01_Infografico_do_projeto_e_Lattes.png",
+   "projeto": "elattes",
+   "frente": "ciencia",
+   "revisado": true
+  },
+  {
+   "titulo": "Bases Científicas e Ciência da Ciência em Rede",
+   "arquivo": "midia/infograficos/P02_Infografico_do_projeto_Bases_Cientificas_e_Ciencia_da_Ciencia_em_Rede.png",
+   "projeto": "bases-cientificas",
+   "frente": "ciencia",
+   "revisado": true
+  },
+  {
+   "titulo": "Lupa Digital: editais",
+   "arquivo": "midia/infograficos/P03_Infografico_do_projeto_Lupa_Digital_editais.png",
+   "projeto": "lupa-digital",
+   "frente": "ciencia",
+   "revisado": true
+  },
+  {
+   "titulo": "INPI: Patentes — sistema centralizado de pesquisa de patentes",
+   "arquivo": "midia/infograficos/P04_Infografico_do_projeto_INPI_Patentes_sistema_centralizado_de_pesquisa_.png",
+   "projeto": "patentes",
+   "frente": "ciencia",
+   "revisado": true
+  },
+  {
+   "titulo": "Observatório de IA",
+   "arquivo": "midia/infograficos/P05b_Infografico_do_projeto_Observatorio_de_IA.png",
+   "projeto": "observatorio",
+   "frente": "ciencia",
+   "revisado": true
+  },
+  {
+   "titulo": "Infraestrutura (Hermes): leitura do SEI",
+   "arquivo": "midia/infograficos/P06_Infografico_do_projeto_Infraestrutura_Hermes_leitura_do_SEI.png",
+   "projeto": "hermes",
+   "frente": "gestao",
+   "revisado": true
+  },
+  {
+   "titulo": "Acompanhamento de Projetos",
+   "arquivo": "midia/infograficos/P07_Infografico_do_projeto_Acompanhamento_de_Projetos.png",
+   "projeto": "acompanhamento-projetos",
+   "frente": "gestao",
+   "revisado": true
+  },
+  {
+   "titulo": "MMI: Modelo de Maturidade Institucional em IA",
+   "arquivo": "midia/infograficos/P08_Infografico_do_projeto_MMI_Modelo_de_Maturidade_Institucional_em_IA.png",
+   "projeto": "mmi",
+   "frente": "gestao",
+   "revisado": true
+  },
+  {
+   "titulo": "SEDES: apoio aos CRAS e CREAS",
+   "arquivo": "midia/infograficos/P09_Infografico_do_projeto_SEDES_apoio_aos_CRAS_e_CREAS.png",
+   "projeto": "sedes",
+   "frente": "gestao",
+   "revisado": true
+  },
+  {
+   "titulo": "BBSIA — Banco Brasileiro de Soluções de IA",
+   "arquivo": "midia/infograficos/P10_Infografico_do_projeto_BBSIA_Banco_Brasileiro_de_Solucoes_de_IA.png",
+   "projeto": "bbsia",
+   "frente": "gestao",
+   "revisado": true
+  },
+  {
+   "titulo": "Governança de IA e Políticas Públicas",
+   "arquivo": "midia/infograficos/P11b_Infografico_do_projeto_Governanca_de_IA_e_Politicas_Publicas.png",
+   "projeto": "governanca-ia",
+   "frente": "gestao",
+   "revisado": true
+  },
+  {
+   "titulo": "SIS-ARBO: Painel da Dengue (SES/DF)",
+   "arquivo": "midia/infograficos/P12_Infografico_do_projeto_SIS_ARBO_Painel_da_Dengue_SES_DF.png",
+   "projeto": "sis-arbo-ephic",
+   "frente": "saude",
+   "revisado": true
+  },
+  {
+   "titulo": "EPHIC: acompanhamento do bebê no parto",
+   "arquivo": "midia/infograficos/P13_Infografico_do_projeto_EPHIC_acompanhamento_do_bebe_no_parto.png",
+   "projeto": "sis-arbo-ephic",
+   "frente": "saude",
+   "revisado": true
+  },
+  {
+   "titulo": "VigiaDengue",
+   "arquivo": "midia/infograficos/P14b_Infografico_do_projeto_VigiaDengue.png",
+   "projeto": "vigiadengue",
+   "frente": "saude",
+   "revisado": true
+  },
+  {
+   "titulo": "IA para Universitários (DataCamp)",
+   "arquivo": "midia/infograficos/P15_Infografico_do_projeto_IA_para_Universitarios_DataCamp.png",
+   "projeto": "ia-para-universitarios",
+   "frente": "formacao",
+   "revisado": true
+  },
+  {
+   "titulo": "IA com Responsabilidade (rede pública de educação)",
+   "arquivo": "midia/infograficos/P16_Infografico_do_projeto_IA_com_Responsabilidade_rede_publica_de_educaca.png",
+   "projeto": "ia-com-responsabilidade",
+   "frente": "formacao",
+   "revisado": true
+  },
+  {
+   "titulo": "SEIA: plano e material, com o professor no controle",
+   "arquivo": "midia/infograficos/P17_Infografico_do_projeto_SEIA_plano_e_material_com_o_professor_no_contro.png",
+   "projeto": "seia",
+   "frente": "formacao",
+   "revisado": true
+  }
+ ],
+ "documentos": [
+  {
+   "titulo": "abertura do evento de 10/12",
+   "arquivo": "midia/slides/S02_Slides_de_apoio_a_fala_abertura_do_evento_de_10_12.pdf",
+   "revisado": true
+  },
+  {
+   "titulo": "Conheça o NIAUnDF (página web)",
+   "arquivo": "midia/relatorios/T01_Relatorio_post_de_blog_Conheca_o_NIAUnDF_pagina_web.md",
+   "revisado": true
+  },
+  {
+   "titulo": "situação institucional do NIAUnDF e parceria com o CIIA",
+   "arquivo": "midia/relatorios/T02_Relatorio_briefing_situacao_institucional_do_NIAUnDF_e_parceria_com_o_.md",
+   "revisado": true
+  },
+  {
+   "titulo": "Relatório kit de redes sociais (Instagram, LinkedIn, YouTube)",
+   "arquivo": "midia/relatorios/T04_Relatorio_kit_de_redes_sociais_Instagram_LinkedIn_YouTube.md",
+   "revisado": true
+  },
+  {
+   "titulo": "Formação de pessoas",
+   "arquivo": "midia/relatorios/T11_Relatorio_detalhado_da_frente_Formacao_de_pessoas.md",
+   "frente": "formacao",
+   "revisado": true
+  },
+  {
+   "titulo": "IA na gestão pública",
+   "arquivo": "midia/relatorios/T12_Relatorio_detalhado_da_frente_IA_na_gestao_publica.md",
+   "frente": "gestao",
+   "revisado": true
+  },
+  {
+   "titulo": "IA na saúde (dengue e SUS)",
+   "arquivo": "midia/relatorios/T13_Relatorio_detalhado_da_frente_IA_na_saude_dengue_e_SUS.md",
+   "frente": "saude",
+   "revisado": true
+  },
+  {
+   "titulo": "Ciência da ciência (NIASci)",
+   "arquivo": "midia/relatorios/T14_Relatorio_detalhado_da_frente_Ciencia_da_ciencia_NIASci.md",
+   "frente": "ciencia",
+   "revisado": true
+  },
+  {
+   "titulo": "Ações do núcleo: criação oficial, publicações, Gov Learning, evento e pré-projetos",
+   "arquivo": "midia/relatorios/T15_Relatorio_detalhado_da_frente_Acoes_do_nucleo_criacao_oficial_publicac.md",
+   "revisado": true
+  }
+ ]
+}

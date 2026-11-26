@@ -1,0 +1,24 @@
+{
+  "_leia": "Endereços dos sistemas no ar e canais. Deixe \"\" quando não houver: o botão some sozinho. \"externo\": true = site de parceiro (mostra o botão na página do projeto, mas não o selo \"no ar\"). Só publique endereço confirmado com a coordenação.",
+  "sistemas": {
+    "acompanhamento_projetos": { "rotulo": "Acessar a plataforma", "url": "https://pla.niaundf.cloud" },
+    "elattes": { "rotulo": "Acessar o e-Lattes", "url": "https://fapdf.elattes.com.br", "_obs": "instância de trabalho; trocar pela instância UnDF no servidor, se houver" },
+    "lupa_digital": { "rotulo": "Acessar a Lupa Digital", "url": "https://lupadigital.niaundf.cloud/" },
+    "hermes": { "rotulo": "Acessar o Benchmark", "url": "https://niaundf.cloud/" },
+    "seia": { "rotulo": "Acessar o SEIA", "url": "" },
+    "bbsia": { "rotulo": "Acessar o BBSIA — Banco Brasileiro de Soluções de IA", "url": "" },
+    "observatorio": { "rotulo": "IA para o Futuro (Ibict)", "url": "https://iafuturo.ibict.br", "externo": true },
+    "datacamp": { "rotulo": "Inscrição no DataCamp", "url": "", "externo": true }
+  },
+  "canais": {
+    "youtube": "",
+    "instagram": "",
+    "email": ""
+  },
+  "documentos": {
+    "regimento": { "rotulo": "Regimento Interno (Versão 4, 16/11/2026, em tramitação)", "url": "", "_obs": "publicar o PDF só com autorização da coordenação" },
+    "minuta_niasci": { "rotulo": "Minuta da estrutura do NIASci", "url": "" },
+    "livro_branco": { "rotulo": "Livro de proposições institucionais sobre IA", "url": "" },
+    "livro_verde": { "rotulo": "Livro Verde", "url": "" }
+  }
+}
