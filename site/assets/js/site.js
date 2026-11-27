@@ -19,7 +19,7 @@
   topo.innerHTML = `<div class="wrap">
       <a class="marca" href="index.html"><img src="assets/img/niaundf.jpg" alt="Logo NIAUnDF"><span>NIAUnDF</span></a>
       <button class="menu-botao" aria-expanded="false" aria-controls="menu">Menu</button>
-      <nav class="menu" id="menu">${PAGINAS.map(([h, t]) => `<a href="${h}"${h === atual ? ' aria-current="page"' : ""}>${t}</a>`).join("")}</nav>
+      <nav class="menu" id="menu">${PAGINAS.map(([h, t]) => `<a href="${h}"${h === atual ? ' aria-current="page"' : ""}${h === "index.html#participe" ? ' class="cta-topo"' : ""}>${t}</a>`).join("")}</nav>
     </div>`;
   document.body.prepend(topo);
   $(".menu-botao", topo).addEventListener("click", (e) => {
@@ -69,11 +69,7 @@
       infs.length ? `<span class="etiqueta">Infográfico${infs.length > 1 ? "s" : ""}</span>` : "",
       vids.length ? `<span class="etiqueta">Vídeo</span>` : "",
     ].filter(Boolean).join(" ");
-    const capa = infs[0]
-      ? `<a href="projeto.html?id=${p.id}"><img loading="lazy" src="${esc(infs[0].arquivo)}" alt="Infográfico: ${esc(p.titulo)}" style="border-radius:10px;border:1px solid var(--azul-borda);max-height:170px;width:100%;object-fit:cover;object-position:top"></a>`
-      : "";
     return `<article class="cartao" data-frente="${p.frente}" data-nucleo="${esc(p.nucleo)}">
-        ${capa}
         <div>${etiquetaNucleo(p)} ${noar} ${selosMidia}</div>
         <h3>${esc(p.titulo)}</h3>
         <p>${esc(p.chamada)}</p>
