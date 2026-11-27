@@ -31,6 +31,28 @@ site/
 └── midia/              vídeos, áudios, infográficos, relatórios e slides do NotebookLM (lista em midia/LEIA-ME_midia.md)
 ```
 
+## Prévia das páginas
+
+### Início (`index.html`)
+
+![Página inicial do NIAUnDF](docs/prints/01_inicio.png)
+
+### Projetos (`projetos.html`)
+
+![Catálogo de projetos do NIAUnDF](docs/prints/02_projetos.png)
+
+### Projeto (`projeto.html?id=elattes`)
+
+![Página individual de projeto — e-Lattes](docs/prints/03_projeto.png)
+
+### Institucional (`institucional.html`)
+
+![Página institucional do NIAUnDF](docs/prints/04_institucional.png)
+
+### Mídia (`midia.html`)
+
+![Biblioteca de mídia do NIAUnDF](docs/prints/05_midia.png)
+
 ## Regras que não mudam
 
 - **Logos sempre sobre fundo branco.** O nome é **NIAUnDF**, sem hífen.
