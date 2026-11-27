@@ -35,23 +35,23 @@ site/
 
 ### Início (`index.html`)
 
-![Página inicial do NIAUnDF](docs/prints/01_inicio.png)
+![Página inicial do NIAUnDF](site/docs/prints/01_inicio.png)
 
 ### Projetos (`projetos.html`)
 
-![Catálogo de projetos do NIAUnDF](docs/prints/02_projetos.png)
+![Catálogo de projetos do NIAUnDF](site/docs/prints/02_projetos.png)
 
 ### Projeto (`projeto.html?id=elattes`)
 
-![Página individual de projeto — e-Lattes](docs/prints/03_projeto.png)
+![Página individual de projeto — e-Lattes](site/docs/prints/03_projeto.png)
 
 ### Institucional (`institucional.html`)
 
-![Página institucional do NIAUnDF](docs/prints/04_institucional.png)
+![Página institucional do NIAUnDF](site/docs/prints/04_institucional.png)
 
 ### Mídia (`midia.html`)
 
-![Biblioteca de mídia do NIAUnDF](docs/prints/05_midia.png)
+![Biblioteca de mídia do NIAUnDF](site/docs/prints/05_midia.png)
 
 ## Regras que não mudam
 
