@@ -1,4 +1,4 @@
-/* NIAUnDF — script único. Monta topo e rodapé, lê data/*.json e preenche as páginas.
+/* NIAUnDF: script único. Monta topo e rodapé, lê data/*.json e preenche as páginas.
    Precisa ser servido por HTTP (nginx, ou "python3 -m http.server" para testar). */
 (function () {
   const PAGINAS = [
@@ -30,7 +30,7 @@
   rod.className = "rodape-site";
   rod.innerHTML = `<div class="wrap">
       <div class="logos"><img src="assets/img/niaundf.jpg" alt="NIAUnDF"><img src="assets/img/undf.png" alt="UnDF"><img src="assets/img/ciia.png" alt="CIIA-DF"></div>
-      <p><strong>NIAUnDF</strong> — Núcleo de Inteligência Artificial da Universidade do Distrito Federal Professor Jorge Amaury Maia Nunes.<br>
+      <p><strong>NIAUnDF</strong>: Núcleo de Inteligência Artificial da Universidade do Distrito Federal Professor Jorge Amaury Maia Nunes.<br>
       Coordenação pro tempore prevista para a instalação: Prof. Ricardo Sampaio e Prof. Adam Gontijo.</p>
       <p id="canais"></p>
     </div>`;
@@ -51,7 +51,7 @@
         <button type="button" data-zoom="mais" title="Aumentar zoom">+ Zoom</button>
         <a id="lb-proj" href="#" hidden>Ver projeto →</a>
         <a id="lb-orig" href="#" target="_blank" rel="noopener">Abrir arquivo original ↗</a>
-        <button type="button" class="lb-fechar" data-zoom="fechar">✕ Fechar</button>
+        <button type="button" class="lb-fechar" data-zoom="fechar">Fechar</button>
       </div>
     </div>
     <div class="lightbox-palco" id="lb-palco">
@@ -188,7 +188,7 @@
     <article class="cartao cartao-diagrama">
       <div class="diagrama-moldura" data-lightbox="${esc(i.arquivo)}" data-titulo="${esc(i.titulo)}" data-projeto="${esc(i.projeto || "")}">
         <img loading="lazy" src="${esc(i.arquivo)}" alt="Diagrama: ${esc(i.titulo)}">
-        <span class="diagrama-lupa">🔍 Ampliar diagrama</span>
+        <span class="diagrama-lupa">Ampliar diagrama</span>
       </div>
       <h3>${esc(i.titulo)}</h3>
       <div class="diagrama-acoes">
@@ -209,7 +209,7 @@
     document.querySelectorAll("[data-doc]").forEach((el) => {
       const d = (cfg.documentos || {})[el.dataset.doc];
       if (d && d.url) el.innerHTML = `<a class="botao secundario" href="${esc(d.url)}">${esc(d.rotulo)}</a>`;
-      else el.innerHTML = `<span class="aviso">${esc(d ? d.rotulo : "")} — publicação em breve.</span>`;
+      else el.innerHTML = `<span class="aviso">${esc(d ? d.rotulo : "")}: publicação em breve.</span>`;
     });
   });
 
@@ -256,7 +256,7 @@
       <div class="grade g2" style="align-items:start">
         ${auds.map((a) => renderAudioCard(a, `Podcast da frente`)).join("")}
         ${infs.map((i) => renderDiagramaCard(i, false)).join("")}
-        ${vids.map((v) => `<article class="cartao ${v.vertical ? "cartao-reel" : ""}"><span class="etiqueta ${v.vertical ? "reel" : ""}">${v.vertical ? "📱 Reel · 60s" : "🎬 Vídeo"}</span><div class="${v.vertical ? "palco-reel" : "palco-video"}" style="max-height:280px"><video controls preload="metadata" src="${esc(v.arquivo)}"></video></div><h3>${esc(v.titulo)}</h3></article>`).join("")}
+        ${vids.map((v) => `<article class="cartao ${v.vertical ? "cartao-reel" : ""}"><span class="etiqueta ${v.vertical ? "reel" : ""}">${v.vertical ? "Reel · 60s" : "Vídeo"}</span><div class="${v.vertical ? "palco-reel" : "palco-video"}" style="max-height:280px"><video controls preload="metadata" src="${esc(v.arquivo)}"></video></div><h3>${esc(v.titulo)}</h3></article>`).join("")}
         ${docs.map((d) => `<article class="cartao"><span class="etiqueta">Relatório da frente</span><h3>${esc(d.titulo)}</h3><div class="rodape"><a class="botao secundario" href="${esc(d.arquivo)}" target="_blank">Abrir relatório</a></div></article>`).join("")}
       </div>
     </div>`;
@@ -307,7 +307,7 @@
         const id = new URLSearchParams(location.search).get("id");
         const p = ps.find((x) => x.id === id);
         if (!p) { alvo.innerHTML = '<p>Projeto não encontrado. <a href="projetos.html">Ver todos os projetos</a>.</p>'; return; }
-        document.title = `${p.titulo} — NIAUnDF`;
+        document.title = `${p.titulo} | NIAUnDF`;
         const s = p.link && cfg.sistemas[p.link];
         const bloco = (t, h) => (h && h.replace(/<[^>]+>/g, "").trim() ? `<h2>${t}</h2>${h}` : "");
         const infsProj = (m.infograficos || []).filter((i) => temMidia(i) && i.projeto === p.id);
@@ -316,7 +316,7 @@
           <h2>Diagramas e vídeos do projeto</h2>
           <div class="midia grade g2" style="margin-bottom:16px">
             ${infsProj.map((i) => renderDiagramaCard(i, false)).join("")}
-            ${vidsProj.map((v) => `<article class="cartao ${v.vertical ? "cartao-reel" : ""}"><span class="etiqueta ${v.vertical ? "reel" : ""}">${v.vertical ? "📱 Reel · 60s" : "🎬 Vídeo do projeto"}</span><div class="${v.vertical ? "palco-reel" : "palco-video"}"><video controls preload="metadata" src="${esc(v.arquivo)}"></video></div><h3>${esc(v.titulo)}</h3></article>`).join("")}
+            ${vidsProj.map((v) => `<article class="cartao ${v.vertical ? "cartao-reel" : ""}"><span class="etiqueta ${v.vertical ? "reel" : ""}">${v.vertical ? "Reel · 60s" : "Vídeo do projeto"}</span><div class="${v.vertical ? "palco-reel" : "palco-video"}"><video controls preload="metadata" src="${esc(v.arquivo)}"></video></div><h3>${esc(v.titulo)}</h3></article>`).join("")}
           </div>` : "";
         const frenteBloco = renderMidiaFrente(p.frente, p.frente_nome, m);
         alvo.innerHTML = `
@@ -365,7 +365,7 @@
 
       sec("#m-videos", videosHoriz.map((v) => `
         <article class="cartao">
-          <div class="proj-tags"><span class="etiqueta">🎬 Vídeo · 16:9</span>${v.projeto ? '<span class="etiqueta niasci">Projeto</span>' : ""}</div>
+          <div class="proj-tags"><span class="etiqueta">Vídeo · 16:9</span>${v.projeto ? '<span class="etiqueta niasci">Projeto</span>' : ""}</div>
           ${v.youtube
             ? `<div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/${esc(v.youtube)}" title="${esc(v.titulo)}" allowfullscreen loading="lazy"></iframe></div>`
             : `<div class="palco-video"><video controls preload="metadata" src="${esc(v.arquivo)}"></video></div>`}
@@ -376,7 +376,7 @@
 
       sec("#m-reels", videosReels.map((v) => `
         <article class="cartao cartao-reel">
-          <div class="proj-tags"><span class="etiqueta reel">📱 Reel · 60s</span></div>
+          <div class="proj-tags"><span class="etiqueta reel">Reel · 60s</span></div>
           <div class="palco-reel"><video controls preload="metadata" src="${esc(v.arquivo)}"></video></div>
           <h3>${esc(v.titulo)}</h3>
           ${v.descricao ? `<p>${esc(v.descricao)}</p>` : ""}
@@ -390,11 +390,127 @@
 
       sec("#m-documentos", (m.documentos || []).filter(tem).map((d) => `
         <article class="cartao">
-          <div><span class="etiqueta">${d.arquivo && d.arquivo.endsWith(".pdf") ? "📄 Slides / PDF" : "📑 Relatório"}</span></div>
+          <div><span class="etiqueta">${d.arquivo && d.arquivo.endsWith(".pdf") ? "Slides / PDF" : "Relatório"}</span></div>
           <h3>${esc(d.titulo)}</h3>
           ${d.descricao ? `<p>${esc(d.descricao)}</p>` : ""}
           <div class="rodape"><a class="botao secundario" href="${esc(d.arquivo)}" target="_blank" rel="noopener">Abrir documento ↗</a></div>
         </article>`).join(""));
     });
   }
+
+  // Componentes interativos: vitrines com abas/passos, carrossel horizontal e slider das frentes
+  const vincularSwipe = (el, onDir) => {
+    let x0 = null;
+    el.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    el.addEventListener("touchend", (e) => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      x0 = null;
+      if (Math.abs(dx) > 42) onDir(dx < 0 ? 1 : -1);
+    }, { passive: true });
+  };
+
+  document.querySelectorAll("[data-vitrine]").forEach((box) => {
+    const paineis = [...box.querySelectorAll("[data-painel]")];
+    const gatilhos = [...box.querySelectorAll("[data-indice]")];
+    const contador = box.querySelector("[data-contador]");
+    if (!paineis.length) return;
+    let atualIdx = 0;
+
+    const irPara = (n) => {
+      atualIdx = (n + paineis.length) % paineis.length;
+      paineis.forEach((p, i) => p.classList.toggle("ativo", i === atualIdx));
+      gatilhos.forEach((g) => g.setAttribute("aria-selected", String(Number(g.dataset.indice) === atualIdx)));
+      if (contador) contador.textContent = `${atualIdx + 1} / ${paineis.length}`;
+    };
+
+    box.addEventListener("click", (e) => {
+      const g = e.target.closest("[data-indice]");
+      if (g) { irPara(Number(g.dataset.indice)); return; }
+      const d = e.target.closest("[data-dir]");
+      if (d) irPara(atualIdx + Number(d.dataset.dir));
+    });
+    vincularSwipe(box, (dir) => irPara(atualIdx + dir));
+    irPara(0);
+  });
+
+  document.querySelectorAll("[data-carrossel]").forEach((box) => {
+    const faixa = box.querySelector("[data-faixa]");
+    const slides = faixa ? [...faixa.children] : [];
+    const btnPrev = box.querySelector("[data-prev]");
+    const btnNext = box.querySelector("[data-next]");
+    const contador = box.querySelector("[data-contador]");
+    const pontosBox = box.querySelector("[data-pontos]");
+    if (!faixa || !slides.length) return;
+
+    let atualIdx = 0;
+    if (pontosBox) {
+      pontosBox.innerHTML = slides.map((_, i) => `<button type="button" class="slide-ponto" aria-selected="${i === 0}" data-p="${i}" aria-label="Item ${i + 1}"></button>`).join("");
+    }
+    const pontos = pontosBox ? [...pontosBox.querySelectorAll("[data-p]")] : [];
+
+    const atualizarUI = (idx) => {
+      atualIdx = Math.max(0, Math.min(slides.length - 1, idx));
+      if (contador) contador.textContent = `${atualIdx + 1} / ${slides.length}`;
+      pontos.forEach((p, i) => p.setAttribute("aria-selected", String(i === atualIdx)));
+      if (btnPrev) btnPrev.disabled = atualIdx === 0;
+      if (btnNext) btnNext.disabled = faixa.scrollLeft + faixa.clientWidth >= faixa.scrollWidth - 8;
+    };
+
+    const rolarPara = (idx) => {
+      const alvoIdx = Math.max(0, Math.min(slides.length - 1, idx));
+      const slide = slides[alvoIdx];
+      faixa.scrollTo({ left: slide.offsetLeft - faixa.offsetLeft, behavior: "smooth" });
+      atualizarUI(alvoIdx);
+    };
+
+    if (btnPrev) btnPrev.addEventListener("click", () => rolarPara(atualIdx - 1));
+    if (btnNext) btnNext.addEventListener("click", () => rolarPara(atualIdx + 1));
+    if (pontosBox) {
+      pontosBox.addEventListener("click", (e) => {
+        const b = e.target.closest("[data-p]");
+        if (b) rolarPara(Number(b.dataset.p));
+      });
+    }
+    let timerScroll = null;
+    faixa.addEventListener("scroll", () => {
+      clearTimeout(timerScroll);
+      timerScroll = setTimeout(() => {
+        const left = faixa.scrollLeft + faixa.offsetLeft;
+        let melhor = 0;
+        let menorDist = Infinity;
+        slides.forEach((s, i) => {
+          const dist = Math.abs(s.offsetLeft - left);
+          if (dist < menorDist) { menorDist = dist; melhor = i; }
+        });
+        atualizarUI(melhor);
+      }, 60);
+    }, { passive: true });
+    atualizarUI(0);
+  });
+
+  document.querySelectorAll("[data-frentes]").forEach((box) => {
+    const trilha = box.querySelector("[data-trilha]");
+    const slides = trilha ? [...trilha.children] : [];
+    const gatilhos = [...box.querySelectorAll("[data-indice]")];
+    const contador = box.querySelector("[data-contador]");
+    if (!trilha || !slides.length) return;
+    let atualIdx = 0;
+
+    const irPara = (n) => {
+      atualIdx = (n + slides.length) % slides.length;
+      trilha.style.transform = `translateX(-${atualIdx * 100}%)`;
+      gatilhos.forEach((g) => g.setAttribute("aria-selected", String(Number(g.dataset.indice) === atualIdx)));
+      if (contador) contador.textContent = `${atualIdx + 1} / ${slides.length}`;
+    };
+
+    box.addEventListener("click", (e) => {
+      const g = e.target.closest("[data-indice]");
+      if (g) { irPara(Number(g.dataset.indice)); return; }
+      const d = e.target.closest("[data-dir]");
+      if (d) irPara(atualIdx + Number(d.dataset.dir));
+    });
+    vincularSwipe(trilha, (dir) => irPara(atualIdx + dir));
+    irPara(0);
+  });
 })();

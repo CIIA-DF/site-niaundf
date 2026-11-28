@@ -25,7 +25,7 @@
   },
   {
    "id": "seia",
-   "titulo": "SEIA — planos de apoio pedagógico individualizados com IA",
+   "titulo": "SEIA: planos de apoio pedagógico individualizados com IA",
    "chamada": "O plano de apoio individual que o professor não tem tempo de fazer. A IA escreve o rascunho; quem decide e libera é o professor.",
    "frente": "formacao",
    "frente_nome": "Formação de pessoas",
@@ -37,7 +37,7 @@
    "resultados_html": "<ul>\n<li>Aplicativo web (Angular e Spring Boot) que gera, edita e exporta em PDF o Plano Individualizado de Aprendizagem e\n  Apoio, desenvolvido na iniciação científica de 2025/2026.</li>\n<li>Artigo \"Personalização de ensino em escala: desafios e possibilidades do uso de inteligência artificial generativa\n  na elaboração de planos de apoio pedagógico individualizados\" (IC 2025/2026).</li>\n<li>Cadernos de teste no NotebookLM para Lógica de Programação em C e Fundamentos de Sistemas de Informação, e o método\n  para montar os próximos.</li>\n<li>Piloto com aluna fictícia na Mostra do NIAUnDF, em 10/12/2026.</li>\n<li>Projeto contemplado no PIBEX 2026 da UnDF, de 01/10/2026 a 30/09/2027.</li>\n<li>Resultado da validação com docentes e estudantes: .</li>\n</ul>",
    "parceiros_html": "<p>O projeto é da própria UnDF, com público interno: docentes e estudantes. O código vai para a organização do CIIA\nno GitHub. Parceria com professores da pedagogia para o grupo consultivo: .</p>",
    "participar_html": "<ul>\n<li><strong>Professor:</strong> testar o SEIA com uma turma, integrar o grupo consultivo ou validar o caderno da sua disciplina.</li>\n<li><strong>Aluno:</strong> extensão curricularizada em 2027-1 (desenvolvimento em Angular ou Spring Boot, ou avaliação de\n  material de estudo) ou iniciação científica.</li>\n<li>Fale com a coordenação do NIAUnDF (contato abaixo).</li>\n</ul>",
-   "nucleo_html": "<p>NIAUnDF — Núcleo de IA da UnDF.</p>"
+   "nucleo_html": "<p>NIAUnDF: Núcleo de IA da UnDF.</p>"
   },
   {
    "id": "ia-com-responsabilidade",
@@ -86,11 +86,11 @@
    "resultados_html": "<ul>\n<li>Plataforma no ar: https://pla.niaundf.cloud (nível do aluno; acesso por conta).</li>\n<li>Pesquisa sobre o que as visões de coordenação e de portfólio devem conter: padrões de gestão, design de painel,\n  13 ferramentas e a norma acadêmica.</li>\n<li>Documento de intenção das visões novas e revisão da plataforma em 14 demandas.</li>\n<li>Protótipo das visões do coordenador e da Pró-Reitoria, com dados fictícios.</li>\n<li>Demonstração na Mostra do NIAUnDF, em 10/12/2026.</li>\n<li>Resultado da validação com docentes e alunos: .</li>\n</ul>",
    "parceiros_html": "<p>Pró-Reitoria de Extensão da UnDF, que tem sistema próprio de portfólio com que o projeto vai conversar\n.</p>",
    "participar_html": "<ul>\n<li><strong>Professor:</strong> coorientar a frente de desenvolvimento ou testar a visão do coordenador com os seus projetos.</li>\n<li><strong>Aluno:</strong> extensão curricularizada em 2027-1 ou iniciação científica (pré-projeto já escrito).</li>\n<li>Fale com a coordenação do NIAUnDF (contato abaixo).</li>\n</ul>",
-   "nucleo_html": "<p>NIAUnDF — Núcleo de IA da UnDF.</p>"
+   "nucleo_html": "<p>NIAUnDF: Núcleo de IA da UnDF.</p>"
   },
   {
    "id": "mmi",
-   "titulo": "MMI — Modelo de Maturidade Institucional em IA generativa",
+   "titulo": "MMI: Modelo de Maturidade Institucional em IA generativa",
    "chamada": "Como uma universidade pública passa do uso individual e informal de IA para um uso governado, medido e melhorado: um estudo aplicado na própria UnDF.",
    "frente": "gestao",
    "frente_nome": "IA na gestão pública",
@@ -106,7 +106,7 @@
   },
   {
    "id": "bbsia",
-   "titulo": "BBSIA — Banco Brasileiro de Soluções de IA",
+   "titulo": "BBSIA: Banco Brasileiro de Soluções de IA",
    "chamada": "Um catálogo público das soluções de IA do setor público brasileiro, avaliadas para reúso.",
    "frente": "gestao",
    "frente_nome": "IA na gestão pública",
@@ -169,7 +169,7 @@
    "resultados_html": "<ul>\n<li>Protótipo navegável do SIS-ARBO, em Vue.js e Laravel, entregue em 10/12/2026 .</li>\n<li>Plano de hardware do EPHIC, com lista de materiais nacionais de baixo custo e metas do MVP (acurácia ≥ 95%,\n  transmissão ≥ 99%, latência &lt; 2 s, bateria ≥ 8 h); resultados de bancada: .</li>\n<li>Primeira versão da interface do EPHIC: .</li>\n<li>Demonstração na Mostra do NIAUnDF, em 10/12/2026.</li>\n</ul>",
    "parceiros_html": "<ul>\n<li>Secretaria de Saúde do Distrito Federal, pelas gestoras das ações contra as arboviroses .</li>\n<li>ESCS, Escola Superior de Ciências da Saúde, hoje parte da UnDF.</li>\n</ul>",
    "participar_html": "<ul>\n<li><strong>Professor:</strong> da saúde coletiva, para o piloto do SIS-ARBO com a SES-DF; de obstetrícia, enfermagem obstétrica ou\n  engenharia biomédica, para o EPHIC.</li>\n<li><strong>Aluno:</strong> extensão curricularizada em 2027-1, iniciação científica ou PIBEX; procuramos quem saiba ou queira\n  aprender eletrônica embarcada e desenvolvimento web.</li>\n<li>Fale com a coordenação do NIAUnDF (contato abaixo).</li>\n</ul>",
-   "nucleo_html": "<p>NIAUnDF — Núcleo de IA da UnDF.</p>"
+   "nucleo_html": "<p>NIAUnDF: Núcleo de IA da UnDF.</p>"
   },
   {
    "id": "vigiadengue",
@@ -272,7 +272,7 @@
   },
   {
    "id": "patentes",
-   "titulo": "Patentes — sistema centralizado de pesquisa de patentes",
+   "titulo": "Patentes: sistema centralizado de pesquisa de patentes",
    "chamada": "Essa invenção já existe? Estamos desenhando um sistema que reúne, num lugar só, a busca de patentes e de programas de software do Brasil e do exterior, com um guia passo a passo para quem não é especialista.",
    "frente": "ciencia",
    "frente_nome": "Ciência da ciência (NIASci)",

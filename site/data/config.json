@@ -6,7 +6,7 @@
     "lupa_digital": { "rotulo": "Acessar a Lupa Digital", "url": "https://lupadigital.niaundf.cloud/" },
     "hermes": { "rotulo": "Acessar o Benchmark", "url": "https://niaundf.cloud/" },
     "seia": { "rotulo": "Acessar o SEIA", "url": "" },
-    "bbsia": { "rotulo": "Acessar o BBSIA — Banco Brasileiro de Soluções de IA", "url": "" },
+    "bbsia": { "rotulo": "Acessar o BBSIA: Banco Brasileiro de Soluções de IA", "url": "" },
     "observatorio": { "rotulo": "IA para o Futuro (Ibict)", "url": "https://iafuturo.ibict.br", "externo": true },
     "datacamp": { "rotulo": "Inscrição no DataCamp", "url": "", "externo": true }
   },
