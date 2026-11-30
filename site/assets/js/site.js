@@ -14,17 +14,26 @@
   const json = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json());
 
   // Topo e rodapé
+  const ICONE_MENU = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>';
   const topo = document.createElement("header");
   topo.className = "topo";
   topo.innerHTML = `<div class="wrap">
       <a class="marca" href="index.html"><img src="assets/img/niaundf.jpg" alt="Logo NIAUnDF"><span>NIAUnDF</span></a>
-      <button class="menu-botao" aria-expanded="false" aria-controls="menu">Menu</button>
+      <button class="menu-botao" aria-expanded="false" aria-controls="menu">${ICONE_MENU}<span>Menu</span></button>
       <nav class="menu" id="menu">${PAGINAS.map(([h, t]) => `<a href="${h}"${h === atual ? ' aria-current="page"' : ""}${h === "index.html#participe" ? ' class="cta-topo"' : ""}>${t}</a>`).join("")}</nav>
     </div>`;
   document.body.prepend(topo);
-  $(".menu-botao", topo).addEventListener("click", (e) => {
-    const m = $("#menu"); m.classList.toggle("aberto");
-    e.currentTarget.setAttribute("aria-expanded", m.classList.contains("aberto"));
+  const btnMenu = $(".menu-botao", topo);
+  const navMenu = $("#menu", topo);
+  const alternarMenu = (forcar) => {
+    const aberto = typeof forcar === "boolean" ? forcar : !navMenu.classList.contains("aberto");
+    navMenu.classList.toggle("aberto", aberto);
+    btnMenu.setAttribute("aria-expanded", String(aberto));
+    $("span", btnMenu).textContent = aberto ? "Fechar" : "Menu";
+  };
+  btnMenu.addEventListener("click", () => alternarMenu());
+  navMenu.addEventListener("click", (e) => {
+    if (e.target.closest("a") && navMenu.classList.contains("aberto")) alternarMenu(false);
   });
   const rod = document.createElement("footer");
   rod.className = "rodape-site";
