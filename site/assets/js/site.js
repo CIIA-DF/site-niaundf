@@ -265,7 +265,7 @@
       <div class="grade g2" style="align-items:start">
         ${auds.map((a) => renderAudioCard(a, `Podcast da frente`)).join("")}
         ${infs.map((i) => renderDiagramaCard(i, false)).join("")}
-        ${vids.map((v) => `<article class="cartao ${v.vertical ? "cartao-reel" : ""}"><span class="etiqueta ${v.vertical ? "reel" : ""}">${v.vertical ? "Reel · 60s" : "Vídeo"}</span><div class="${v.vertical ? "palco-reel" : "palco-video"}" style="max-height:280px"><video controls preload="metadata" src="${esc(v.arquivo)}"></video></div><h3>${esc(v.titulo)}</h3></article>`).join("")}
+        ${vids.map((v) => `<article class="cartao ${v.vertical ? "cartao-reel" : ""}"><span class="etiqueta ${v.vertical ? "reel" : ""}">${v.vertical ? "Reel · 60s" : "Vídeo"}</span><div class="${v.vertical ? "palco-reel" : "palco-video"}" style="max-height:280px"><video controls preload="none"${v.capa ? ` poster="${esc(v.capa)}"` : ""} src="${esc(v.arquivo)}"></video></div><h3>${esc(v.titulo)}</h3></article>`).join("")}
         ${docs.map((d) => `<article class="cartao"><span class="etiqueta">Relatório da frente</span><h3>${esc(d.titulo)}</h3><div class="rodape"><a class="botao secundario" href="${esc(d.arquivo)}" target="_blank">Abrir relatório</a></div></article>`).join("")}
       </div>
     </div>`;
@@ -325,7 +325,7 @@
           <h2>Diagramas e vídeos do projeto</h2>
           <div class="midia grade g2" style="margin-bottom:16px">
             ${infsProj.map((i) => renderDiagramaCard(i, false)).join("")}
-            ${vidsProj.map((v) => `<article class="cartao ${v.vertical ? "cartao-reel" : ""}"><span class="etiqueta ${v.vertical ? "reel" : ""}">${v.vertical ? "Reel · 60s" : "Vídeo do projeto"}</span><div class="${v.vertical ? "palco-reel" : "palco-video"}"><video controls preload="metadata" src="${esc(v.arquivo)}"></video></div><h3>${esc(v.titulo)}</h3></article>`).join("")}
+            ${vidsProj.map((v) => `<article class="cartao ${v.vertical ? "cartao-reel" : ""}"><span class="etiqueta ${v.vertical ? "reel" : ""}">${v.vertical ? "Reel · 60s" : "Vídeo do projeto"}</span><div class="${v.vertical ? "palco-reel" : "palco-video"}"><video controls preload="none"${v.capa ? ` poster="${esc(v.capa)}"` : ""} src="${esc(v.arquivo)}"></video></div><h3>${esc(v.titulo)}</h3></article>`).join("")}
           </div>` : "";
         const frenteBloco = renderMidiaFrente(p.frente, p.frente_nome, m);
         alvo.innerHTML = `
@@ -377,7 +377,7 @@
           <div class="proj-tags"><span class="etiqueta">Vídeo · 16:9</span>${v.projeto ? '<span class="etiqueta niasci">Projeto</span>' : ""}</div>
           ${v.youtube
             ? `<div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/${esc(v.youtube)}" title="${esc(v.titulo)}" allowfullscreen loading="lazy"></iframe></div>`
-            : `<div class="palco-video"><video controls preload="metadata" src="${esc(v.arquivo)}"></video></div>`}
+            : `<div class="palco-video"><video controls preload="none"${v.capa ? ` poster="${esc(v.capa)}"` : ""} src="${esc(v.arquivo)}"></video></div>`}
           <h3>${esc(v.titulo)}</h3>
           ${v.descricao ? `<p>${esc(v.descricao)}</p>` : ""}
           ${linkProj(v)}
@@ -386,7 +386,7 @@
       sec("#m-reels", videosReels.map((v) => `
         <article class="cartao cartao-reel">
           <div class="proj-tags"><span class="etiqueta reel">Reel · 60s</span></div>
-          <div class="palco-reel"><video controls preload="metadata" src="${esc(v.arquivo)}"></video></div>
+          <div class="palco-reel"><video controls preload="none"${v.capa ? ` poster="${esc(v.capa)}"` : ""} src="${esc(v.arquivo)}"></video></div>
           <h3>${esc(v.titulo)}</h3>
           ${v.descricao ? `<p>${esc(v.descricao)}</p>` : ""}
           ${linkProj(v)}

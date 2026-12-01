@@ -6,14 +6,16 @@
    "titulo": "NIAUnDF em um minuto",
    "arquivo": "midia/videos/R01_Reel_60s_NIAUnDF_em_um_minuto.mp4",
    "revisado": true,
-   "vertical": true
+   "vertical": true,
+   "capa": "midia/videos/capas/R01_Reel_60s_NIAUnDF_em_um_minuto.jpg"
   },
   {
    "titulo": "IA contra a dengue",
    "arquivo": "midia/videos/R02_Reel_60s_IA_contra_a_dengue.mp4",
    "frente": "saude",
    "revisado": true,
-   "vertical": true
+   "vertical": true,
+   "capa": "midia/videos/capas/R02_Reel_60s_IA_contra_a_dengue.jpg"
   },
   {
    "titulo": "DataCamp sem custo para aluno da UnDF",
@@ -21,7 +23,8 @@
    "projeto": "ia-para-universitarios",
    "frente": "formacao",
    "revisado": true,
-   "vertical": true
+   "vertical": true,
+   "capa": "midia/videos/capas/R03_Reel_60s_DataCamp_sem_custo_para_aluno_da_UnDF.jpg"
   },
   {
    "titulo": "Hermes: IA que lê o SEI",
@@ -29,73 +32,84 @@
    "projeto": "hermes",
    "frente": "gestao",
    "revisado": true,
-   "vertical": true
+   "vertical": true,
+   "capa": "midia/videos/capas/R04_Reel_60s_Hermes_IA_que_le_o_SEI.jpg"
   },
   {
    "titulo": "A criação oficial do NIAUnDF",
    "arquivo": "midia/videos/R05_Reel_60s_A_criacao_oficial_do_NIAUnDF.mp4",
    "revisado": true,
-   "vertical": true
+   "vertical": true,
+   "capa": "midia/videos/capas/R05_Reel_60s_A_criacao_oficial_do_NIAUnDF.jpg"
   },
   {
    "titulo": "NIASci: IA para entender a ciência",
    "arquivo": "midia/videos/R06_Reel_60s_NIASci_IA_para_entender_a_ciencia.mp4",
    "frente": "ciencia",
    "revisado": true,
-   "vertical": true
+   "vertical": true,
+   "capa": "midia/videos/capas/R06_Reel_60s_NIASci_IA_para_entender_a_ciencia.jpg"
   },
   {
    "titulo": "CIIA e NIAUnDF",
    "arquivo": "midia/videos/R07_Reel_60s_CIIA_e_NIAUnDF.mp4",
    "revisado": true,
-   "vertical": true
+   "vertical": true,
+   "capa": "midia/videos/capas/R07_Reel_60s_CIIA_e_NIAUnDF.jpg"
   },
   {
    "titulo": "O que é e o que faz o NIAUnDF (YouTube)",
    "arquivo": "midia/videos/V01_Video_explicativo_O_que_e_e_o_que_faz_o_NIAUnDF_YouTube.mp4",
-   "revisado": true
+   "revisado": true,
+   "capa": "midia/videos/capas/V01_Video_explicativo_O_que_e_e_o_que_faz_o_NIAUnDF_YouTube.jpg"
   },
   {
    "titulo": "Lupa Digital",
    "arquivo": "midia/videos/V26_Video_curto_do_projeto_Lupa_Digital.mp4",
    "projeto": "lupa-digital",
    "frente": "ciencia",
-   "revisado": true
+   "revisado": true,
+   "capa": "midia/videos/capas/V26_Video_curto_do_projeto_Lupa_Digital.jpg"
   },
   {
    "titulo": "INPI: Patentes",
    "arquivo": "midia/videos/V27_Video_curto_do_projeto_INPI_Patentes.mp4",
    "projeto": "patentes",
    "frente": "ciencia",
-   "revisado": true
+   "revisado": true,
+   "capa": "midia/videos/capas/V27_Video_curto_do_projeto_INPI_Patentes.jpg"
   },
   {
    "titulo": "Observatório de IA",
    "arquivo": "midia/videos/V28_Video_curto_do_projeto_Observatorio_de_IA.mp4",
    "projeto": "observatorio",
    "frente": "ciencia",
-   "revisado": true
+   "revisado": true,
+   "capa": "midia/videos/capas/V28_Video_curto_do_projeto_Observatorio_de_IA.jpg"
   },
   {
    "titulo": "Acompanhamento de Projetos",
    "arquivo": "midia/videos/V29_Video_curto_do_projeto_Acompanhamento_de_Projetos.mp4",
    "projeto": "acompanhamento-projetos",
    "frente": "gestao",
-   "revisado": true
+   "revisado": true,
+   "capa": "midia/videos/capas/V29_Video_curto_do_projeto_Acompanhamento_de_Projetos.jpg"
   },
   {
    "titulo": "MMI: Modelo de Maturidade Institucional em IA",
    "arquivo": "midia/videos/V30_Video_curto_do_projeto_MMI_Modelo_de_Maturidade_Institucional_em_IA.mp4",
    "projeto": "mmi",
    "frente": "gestao",
-   "revisado": true
+   "revisado": true,
+   "capa": "midia/videos/capas/V30_Video_curto_do_projeto_MMI_Modelo_de_Maturidade_Institucional_em_IA.jpg"
   },
   {
    "titulo": "SEDES: apoio aos CRAS e CREAS",
    "arquivo": "midia/videos/V31_Video_curto_do_projeto_SEDES_apoio_aos_CRAS_e_CREAS.mp4",
    "projeto": "sedes",
    "frente": "gestao",
-   "revisado": true
+   "revisado": true,
+   "capa": "midia/videos/capas/V31_Video_curto_do_projeto_SEDES_apoio_aos_CRAS_e_CREAS.jpg"
   }
  ],
  "audios": [
