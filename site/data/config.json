@@ -4,7 +4,7 @@
     "acompanhamento_projetos": { "rotulo": "Acessar a plataforma", "url": "https://pla.niaundf.cloud" },
     "elattes": { "rotulo": "Acessar o e-Lattes", "url": "https://fapdf.elattes.com.br", "_obs": "instância de trabalho; trocar pela instância UnDF no servidor, se houver" },
     "lupa_digital": { "rotulo": "Acessar a Lupa Digital", "url": "https://lupadigital.niaundf.cloud/" },
-    "hermes": { "rotulo": "Acessar o Benchmark", "url": "https://niaundf.cloud/" },
+    "hermes": { "rotulo": "Acessar o Benchmark", "url": "https://benchmark.niaundf.cloud" },
     "seia": { "rotulo": "Acessar o SEIA", "url": "" },
     "bbsia": { "rotulo": "Acessar o BBSIA: Banco Brasileiro de Soluções de IA", "url": "" },
     "observatorio": { "rotulo": "IA para o Futuro (Ibict)", "url": "https://iafuturo.ibict.br", "externo": true },
