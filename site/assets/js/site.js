@@ -346,6 +346,7 @@
               ${bloco("O que fazemos", p.fazemos_html)}
               ${bloco("Resultados e produtos", p.resultados_html)}
               ${bloco("Parceiros", p.parceiros_html)}
+              ${bloco("Equipe", p.equipe_html)}
               ${bloco("Como participar", p.participar_html)}
               ${frenteBloco ? `<div class="midia" style="margin-top:32px">${frenteBloco}</div>` : ""}
             </div>
